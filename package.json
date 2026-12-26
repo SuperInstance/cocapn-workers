@@ -1,0 +1,11 @@
+{
+  "name": "cocapn-workers",
+  "version": "0.1.0",
+  "description": "Cloudflare Workers for the Cocapn Fleet \u2014 crab-trap demos and image generation.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
